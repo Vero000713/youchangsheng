@@ -7,19 +7,9 @@
     <meta name="description" content="河南佑长生生物科技有限公司，是一家深耕大健康与身体护理领域的现代化源头企业，定位为大健康个护全品类研发生产与品牌定制一体化服务商。公司依托医圣张仲景故里的深厚底蕴，传承非物质文化遗产配方，将传统草本精粹与现代生物科技深度融合，专注为院线机构、母婴品牌、电商卖家及私域团队提供高品质的OEM/ODM代工服务。咨询电话：19515531385。" />
     <meta name="keywords" content="精油源头工厂,大健康产品全品类代工,资质齐全,儿童小金盾定制,小批量起订,全程备案协助" />
 
+    <meta name="theme-color" content="#FCF8F2"/>
+    <link rel="preload" href="assets/fonts/ycs-serif.woff2" as="font" type="font/woff2" crossorigin/>
     <link rel="stylesheet" href="style.css"/>
-      <style>
-        :root {
-          --primary: #C6A27C;
-          --primary-dark: #A67D56;
-          --accent: #D9A68F;
-          --bg-soft: #F7E9DC;
-          --footer-bg: #4A3B30;
-          --border: #EDDCCC;
-          --text: #3D3026;
-          --text-soft: #8A7763;
-        }
-      </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -61,13 +51,16 @@
 </script>
   </head>
   <body>
-    <header class="topbar">
+    <header class="topbar" id="topbar">
       <div class="wrap topbar-inner">
         <a class="logo" href="#top" title="河南佑长生生物科技有限公司">
-    <span class="logo-word">
-      <span class="logo-word-in">佑长生</span>
-    </span>  </a>
-        <nav class="nav">
+          <span class="logo-seal" aria-hidden="true">佑</span>
+          <span class="logo-text">
+            <span class="logo-name">佑长生</span>
+            <span class="logo-en">YOU CHANG SHENG</span>
+          </span>
+        </a>
+        <nav class="nav" id="nav">
             <a href="#sec-about">关于我们</a>
             <a href="#sec-products">产品展示</a>
             <a href="#sec-scope">主营功效</a>
@@ -79,16 +72,19 @@
             <a href="#sec-honor">资质荣誉</a>
             <a href="#sec-promise">服务承诺</a> -->
             <a href="#sec-faq">常见问题</a>
+            <a class="nav-tel" href="tel:19515531385">19515531385</a>
         </nav>
         <a class="topbar-tel" href="tel:19515531385">19515531385</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
       </div>
     </header>
 
     <section id="top" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="hero-kicker">河南佑长生生物科技有限公司</p>
-          <h1 class="hero-title">大健康外养精油与<br/>母婴洗护代工专家</h1>
+          <p class="hero-kicker"><span class="hero-kicker-line"></span>河南佑长生生物科技有限公司</p>
+          <h1 class="hero-title">大健康外养精油与<br/><em>母婴洗护代工专家</em></h1>
           <!-- <p class="hero-sub">3000㎡现代化生产基地、十万级GMP净化车间与200+成熟配方库，为院线机构、母婴品牌、电商卖家及私域团队提供高品质一站式OEM/ODM代工</p> -->
             <ul class="hero-tags">
                 <li>精油源头工厂</li>
@@ -98,7 +94,19 @@
                 <li>小批量起订</li>
                 <li>全程备案协助</li>
             </ul>
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="tel:19515531385">免费打样咨询</a>
+              <a class="btn btn-ghost" href="#sec-products">浏览产品</a>
+            </div>
         </div>
+      </div>
+      <div class="wrap">
+        <ul class="hero-stats">
+          <li><b data-count="3000">3000</b><small>㎡</small><span>现代化生产基地</span></li>
+          <li><b data-count="200">200</b><small>+</small><span>成熟配方库</span></li>
+          <li><b data-count="10">10</b><small>万+件</small><span>单日产能</span></li>
+          <li><b data-count="10000">10000</b><small>+</small><span>合作客户</span></li>
+        </ul>
       </div>
     </section>
 
@@ -106,26 +114,30 @@
     <main>
         <section id="sec-about" class="block block-about">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">About Us</p>
               <h2 class="block-title">关于我们</h2>
               <span class="block-bar"></span>
                 <p class="block-subtitle">河南佑长生生物科技有限公司——大健康个护全品类研发生产与品牌定制一体化服务商</p>
             </header>
 
                 <div class="about-grid">
-                  <div class="about-text">
+                  <div class="about-text reveal">
                     <div class="prose">
-                      <p>河南佑长生生物科技有限公司，是一家深耕大健康与身体护理领域的现代化源头企业，定位为大健康个护全品类研发生产与品牌定制一体化服务商。公司依托医圣张仲景故里的深厚底蕴，传承非物质文化遗产配方，将传统草本精粹与现代生物科技深度融合，专注为院线机构、母婴品牌、电商卖家及私域团队提供高品质的OEM/ODM代工服务。</p>
+                      <p class="lead">河南佑长生生物科技有限公司，是一家深耕大健康与身体护理领域的现代化源头企业，定位为大健康个护全品类研发生产与品牌定制一体化服务商。公司依托医圣张仲景故里的深厚底蕴，传承非物质文化遗产配方，将传统草本精粹与现代生物科技深度融合，专注为院线机构、母婴品牌、电商卖家及私域团队提供高品质的OEM/ODM代工服务。</p>
                       <p>在核心技术与产能设施上，企业实力雄厚。公司顺利通过ISO 9001质量管理体系认证，坐拥3000㎡现代化生产基地与十万级GMP净化车间。工厂配备专业研发实验室、多套全自动化生产设备及多条灌装线，全面覆盖一般液态（精油、洗护、水剂）与膏霜乳液（面霜、乳膏）等多剂型生产需求，日产能高达10万+件。依托200+成熟配方库，可高效承接成人功效精油、儿童小金盾系列、洗护类及护肤类等全品类产品的规模化与柔性化生产。</p>
                       <p>在服务保障方面，公司提供“一站式服务，让合作更简单”的全链路支持。涵盖免费打样、包装设计、合规备案协助、快速交付及专属贴心服务，累计服务超10000+合作客户的信赖之选。</p>
                       <p>展望未来，河南佑长生始终秉持“品质为基、源头直供”的经营理念，致力于以强大的研发智造能力赋能合作伙伴，缩短产品上市周期，降低投入风险，携手共建大健康产业友好生态。</p>
                     </div>
-                    <p class="prose about-local">支持线下验厂，看的见的更安心，欢迎致电 <strong>19515531385</strong> 获取专属方案！</p>
+                    <p class="about-local">支持线下验厂，看的见的更安心，欢迎致电 <a href="tel:19515531385"><strong>19515531385</strong></a> 获取专属方案！</p>
                   </div>
-                  <div class="about-contact-card">
-                    <img src="assets/company/company1.png" alt="公司图片" loading="lazy">
+                  <div class="about-contact-card reveal">
+                    <div class="about-photo">
+                      <img src="assets/company/company1.png" alt="河南佑长生生物科技有限公司厂区" loading="lazy">
+                      <span class="about-badge"><b>ISO 9001</b>质量管理体系认证</span>
+                    </div>
                     <div class="about-contact-info">
-                      <p class="about-contact-label">咨询热线</p>
+                      <p class="about-contact-label">咨询热线 · 免费打样</p>
                       <a class="about-contact-tel" href="tel:19515531385">19515531385</a>
                     </div>
                   </div>
@@ -209,40 +221,50 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
   </script>
         -->
 
-        <section id="sec-factory" class="block block-factory alt">
+        <section id="sec-factory" class="block block-factory">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">Our Factory</p>
               <h2 class="block-title">工厂展示</h2>
               <span class="block-bar"></span>
+              <p class="block-subtitle">十万级 GMP 净化车间 · 全自动化产线 · 看得见的源头品质</p>
             </header>
 
-                <ul class="prod-grid">
-                    <li class="prod">
+                <ul class="prod-grid factory-grid">
+                    <li class="prod reveal">
                       <img src="assets/factory/factory1.jpg" alt="原料乳化车间" loading="lazy"/>
-                      <p class="prod-name">原料乳化车间</p>
+                      <p class="prod-name"><i>01</i>原料乳化车间</p>
                     </li>
-                    <li class="prod">
+                    <li class="prod reveal">
                       <img src="assets/factory/factory2.png" alt="十万级无尘车间" loading="lazy"/>
-                      <p class="prod-name">十万级无尘车间</p>
+                      <p class="prod-name"><i>02</i>十万级无尘车间</p>
                     </li>
-                    <li class="prod">
+                    <li class="prod reveal">
                       <img src="assets/factory/factory3.png" alt="自动灌装流水线" loading="lazy"/>
-                      <p class="prod-name">自动灌装流水线</p>
+                      <p class="prod-name"><i>03</i>自动灌装流水线</p>
                     </li>
                 </ul>
 
           </div>
         </section>
-        <section id="sec-products" class="block block-products alt">
+        <section id="sec-products" class="block block-products">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">Products</p>
               <h2 class="block-title">产品展示</h2>
               <span class="block-bar"></span>
+              <p class="block-subtitle">四大产品线全剂型覆盖，左右滑动查看更多</p>
             </header>
 
                 <div class="product-showcase">
-                  <div class="hscroll">
-                    <p class="hs-caption">儿童小金盾</p>
+                  <div class="hscroll reveal">
+                    <div class="hs-head">
+                      <p class="hs-caption"><i>01</i>儿童小金盾<span>Children Care</span></p>
+                      <div class="hs-ctrl">
+                        <button type="button" class="hs-arrow hs-prev" aria-label="上一张">‹</button>
+                        <button type="button" class="hs-arrow hs-next" aria-label="下一张">›</button>
+                      </div>
+                    </div>
                     <div class="hs-viewport">
                       <ul class="hs-track">
                         <li class="hs-card">
@@ -281,12 +303,16 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
                           </div>
                         </li>
                       </ul>
-                      <button type="button" class="hs-arrow hs-prev" aria-label="上一张">‹</button>
-                      <button type="button" class="hs-arrow hs-next" aria-label="下一张">›</button>
                     </div>
                   </div>
-                  <div class="hscroll">
-                    <p class="hs-caption">成人功效型按摩油</p>
+                  <div class="hscroll reveal">
+                    <div class="hs-head">
+                      <p class="hs-caption"><i>02</i>成人功效型按摩油<span>Adult Wellness</span></p>
+                      <div class="hs-ctrl">
+                        <button type="button" class="hs-arrow hs-prev" aria-label="上一张">‹</button>
+                        <button type="button" class="hs-arrow hs-next" aria-label="下一张">›</button>
+                      </div>
+                    </div>
                     <div class="hs-viewport">
                       <ul class="hs-track">
                         <li class="hs-card">
@@ -318,12 +344,16 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
                           </div>
                         </li>
                       </ul>
-                      <button type="button" class="hs-arrow hs-prev" aria-label="上一张">‹</button>
-                      <button type="button" class="hs-arrow hs-next" aria-label="下一张">›</button>
                     </div>
                   </div>
-                  <div class="hscroll">
-                    <p class="hs-caption">日用膏霜贴剂</p>
+                  <div class="hscroll reveal">
+                    <div class="hs-head">
+                      <p class="hs-caption"><i>03</i>日用膏霜贴剂<span>Daily Care</span></p>
+                      <div class="hs-ctrl">
+                        <button type="button" class="hs-arrow hs-prev" aria-label="上一张">‹</button>
+                        <button type="button" class="hs-arrow hs-next" aria-label="下一张">›</button>
+                      </div>
+                    </div>
                     <div class="hs-viewport">
                       <ul class="hs-track">
                         <li class="hs-card">
@@ -355,12 +385,16 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
                           </div>
                         </li>
                       </ul>
-                      <button type="button" class="hs-arrow hs-prev" aria-label="上一张">‹</button>
-                      <button type="button" class="hs-arrow hs-next" aria-label="下一张">›</button>
                     </div>
                   </div>
-                  <div class="hscroll">
-                    <p class="hs-caption">线下养生套盒</p>
+                  <div class="hscroll reveal">
+                    <div class="hs-head">
+                      <p class="hs-caption"><i>04</i>线下养生套盒<span>Wellness Kits</span></p>
+                      <div class="hs-ctrl">
+                        <button type="button" class="hs-arrow hs-prev" aria-label="上一张">‹</button>
+                        <button type="button" class="hs-arrow hs-next" aria-label="下一张">›</button>
+                      </div>
+                    </div>
                     <div class="hs-viewport">
                       <ul class="hs-track">
                         <li class="hs-card">
@@ -399,128 +433,146 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
                           </div>
                         </li>
                       </ul>
-                      <button type="button" class="hs-arrow hs-prev" aria-label="上一张">‹</button>
-                      <button type="button" class="hs-arrow hs-next" aria-label="下一张">›</button>
                     </div>
                   </div>
                 </div>
 
           </div>
         </section>
-        <section id="sec-scope" class="block block-scope alt">
+        <section id="sec-scope" class="block block-scope">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">Efficacy</p>
               <h2 class="block-title">主营功效</h2>
               <span class="block-bar"></span>
             </header>
 
-              <ul class="card-grid">
-                  <li class="card">
-                    <p class="card-title">1. 精油外养与理疗</p>
+              <ul class="card-grid scope-grid">
+                  <li class="card reveal">
+                    <span class="card-no">01</span>
+                    <p class="card-title">精油外养与理疗</p>
                     <p class="card-desc">依托源头工厂萃取优势，专研成人功效精油复配。主打经络舒缓按摩、身体紧致塑形、头皮深层理疗及脾胃肝脏调理。</p>
                   </li>
-                  <li class="card">
-                    <p class="card-title">2. 肌底保湿与修护</p>
+                  <li class="card reveal">
+                    <span class="card-no">02</span>
+                    <p class="card-title">肌底保湿与修护</p>
                     <p class="card-desc">针对面霜、水乳、精华等护肤类产品，提供深层补水、屏障修护、抗皱紧致、提亮焕肤及舒缓抗敏等成熟功效配方。</p>
                   </li>
-                  <li class="card">
-                    <p class="card-title">3. 养发生发洗护</p>
+                  <li class="card reveal">
+                    <span class="card-no">03</span>
+                    <p class="card-title">养发生发洗护</p>
                     <p class="card-desc">涵盖中药草本洗发水、沐浴露、洁面乳等洗护类。主打头皮控油去屑、固发养发修护发丝，改善脱发毛囊炎症等头皮问题。</p>
                   </li>
-                  <li class="card">
-                    <p class="card-title">4. 儿童小金盾特护</p>
+                  <li class="card reveal">
+                    <span class="card-no">04</span>
+                    <p class="card-title">儿童小金盾特护</p>
                     <p class="card-desc">严格执行儿童化妆品法规。针对儿童面霜、润肤乳及洗护，主打温和配方、强韧肌肤屏障、舒缓干红皴裂及清爽爽身。</p>
                   </li>
               </ul>
 
           </div>
         </section>
-        <section id="sec-advantages" class="block block-advantages alt">
+        <section id="sec-advantages" class="block block-advantages">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">Why Us</p>
               <h2 class="block-title">核心优势</h2>
               <span class="block-bar"></span>
                 <!-- <p class="block-subtitle">源头工厂的全品类代工壁垒</p> -->
             </header>
 
-              <ul class="card-grid">
-                  <li class="card">
+              <ul class="card-grid adv-grid">
+                  <li class="card reveal">
+                    <span class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V10l6-5 6 5v10M10 20v-5h4v5"/></svg></span>
                     <p class="card-title">全剂型一站式产线</p>
                     <p class="card-desc">打通一般液态（精油/水剂/洗护）、膏霜乳液（面霜/乳膏）、粉剂（爽身粉），免去客户多厂对接烦恼</p>
                   </li>
-                  <li class="card">
+                  <li class="card reveal">
+                    <span class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
                     <p class="card-title">小金盾级严苛品控</p>
                     <p class="card-desc">拥有十万级GMP净化车间及ISO 9001认证，精通儿童化妆品合规代工</p>
                   </li>
-                  <li class="card">
+                  <li class="card reveal">
+                    <span class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7.2 6 10.5A6 6 0 0 1 6 13.5C6 10.2 9 7 12 3z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span>
                     <p class="card-title">精油源头研发力</p>
                     <p class="card-desc">依托南阳草本底蕴，掌握植物萃取核心工艺，储备200+成熟配方。</p>
                   </li>
-                  <li class="card">
+                  <li class="card reveal">
+                    <span class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span>
                     <p class="card-title">小单快反柔性产线</p>
                     <p class="card-desc">200+成熟配方库支撑，提供免费打样。支持小批量起订与大规模量产灵活切换，降低品牌前期试错成本。</p>
                   </li>
               </ul>
           </div>
         </section>
-        <section id="sec-pain" class="block block-pain alt">
+        <section id="sec-pain" class="block block-pain">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">Solutions</p>
               <h2 class="block-title">痛点方案</h2>
               <span class="block-bar"></span>
                 <!-- <p class="block-subtitle">直击个护代工合作高频障碍</p> -->
             </header>
 
-              <ul class="card-grid">
-                  <li class="card">
+              <ul class="card-grid pain-grid">
+                  <li class="card reveal">
+                    <span class="pain-q">您的顾虑</span>
                     <p class="card-title">不懂备案怕违规</p>
+                    <span class="pain-a">佑长生方案</span>
                     <p class="card-desc">针对不懂备案怕违规的客户（特别是儿童产品），我们一对一全程指导，重点协助“小金盾”标识备案及各项国标申报</p>
                   </li>
-                  <li class="card">
+                  <li class="card reveal">
+                    <span class="pain-q">您的顾虑</span>
                     <p class="card-title">担心偷工减料、配方不稳</p>
+                    <span class="pain-a">佑长生方案</span>
                     <p class="card-desc">针对担心偷工减料、配方不稳的客户，我们将核心配方指标白纸黑字写入合同，开放十万级车间随时验厂，并支持第三方权威机构检测兜底，确保功效表里如一</p>
                   </li>
-                  <li class="card">
+                  <li class="card reveal">
+                    <span class="pain-q">您的顾虑</span>
                     <p class="card-title">多剂型采购繁琐</p>
+                    <span class="pain-a">佑长生方案</span>
                     <p class="card-desc">针对多剂型采购繁琐的痛点，我们支持全品类一站式代工</p>
                   </li>
-                  <li class="card">
+                  <li class="card reveal">
+                    <span class="pain-q">您的顾虑</span>
                     <p class="card-title">小单无人接</p>
+                    <span class="pain-a">佑长生方案</span>
                     <p class="card-desc">针对小单无人接的痛点，我们支持小批量柔性起订，灵活切换试产与大货，降低前期库存资金压力</p>
                   </li>
               </ul>
           </div>
         </section>
-        <section id="sec-process" class="block block-process alt">
+        <section id="sec-process" class="block block-process">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">Process</p>
               <h2 class="block-title">服务流程</h2>
               <span class="block-bar"></span>
                 <p class="block-subtitle">清晰透明，从需求到交付全程可控</p>
             </header>
 
               <ol class="steps">
-                  <li class="step">
+                  <li class="step reveal">
                     <span class="step-no">01</span>
                     <p class="step-title">需求沟通</p>
                     <p class="step-desc">明确产品品类（精油/护肤/洗护/儿童小金盾），沟通核心功效诉求与起订量，确认剂型与合规路径。</p>
                   </li>
-                  <li class="step">
+                  <li class="step reveal">
                     <span class="step-no">02</span>
                     <p class="step-title">免费打样</p>
                     <p class="step-desc">依托200+成熟配方库与专业实验室，支持成人精油复配与儿童温和配方定制，3-5个工作日快速出样。</p>
                   </li>
-                  <li class="step">
+                  <li class="step reveal">
                     <span class="step-no">03</span>
                     <p class="step-title">备案协助</p>
                     <p class="step-desc">专业团队全流程跟进。协助普通化妆品备案、重点提供“儿童小金盾”申报指导及大健康产品合规审查。</p>
                   </li>
-                  <li class="step">
+                  <li class="step reveal">
                     <span class="step-no">04</span>
                     <p class="step-title">批量生产</p>
                     <p class="step-desc">十万级GMP净化车间运作，打通液态/膏霜/粉剂全自动产线。按确认样品标准化生产，全程品控溯源。</p>
                   </li>
-                  <li class="step">
+                  <li class="step reveal">
                     <span class="step-no">05</span>
                     <p class="step-title">成品交付</p>
                     <p class="step-desc">支持包装设计对接与个性化贴牌组装，严控出厂质检。高效物流发货，并提供后续配方迭代等贴心售后。</p>
@@ -529,28 +581,34 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
 
           </div>
         </section>
-        <section id="sec-cooperation" class="block block-cooperation alt">
+        <section id="sec-cooperation" class="block block-cooperation">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">Cooperation</p>
               <h2 class="block-title">合作模式</h2>
               <span class="block-bar"></span>
                 <p class="block-subtitle">OEM 来料加工、ODM 包工包料</p>
             </header>
 
-              <ul class="card-grid">
-                  <li class="card">
+              <ul class="card-grid coop-grid">
+                  <li class="card reveal">
+                    <span class="coop-tag">OEM</span>
                     <p class="card-title">OEM 来料加工</p>
                     <p class="card-desc">客户提供配方或指定原料，工厂依托十万级GMP车间与全自动化产线，严格按标准完成代灌装与生产，品控可溯源。</p>
                   </li>
-                  <li class="card">
+                  <li class="card is-featured reveal">
+                    <span class="coop-tag">ODM</span>
+                    <span class="coop-hot">省心之选</span>
                     <p class="card-title">ODM 包工包料（全案定制）</p>
                     <p class="card-desc">依托200+成熟配方库，提供从配方研发、免费打样、原料采购、包装设计到合规备案（含小金盾指导）的一站式全案服务，客户直接拎包卖货。</p>
                   </li>
-                  <li class="card">
+                  <li class="card reveal">
+                    <span class="coop-tag">FLEX</span>
                     <p class="card-title">小批量柔性定制</p>
                     <p class="card-desc">支持小批量起订试水，3-5个工作日快速打样。灵活切换小单试产与大货量产，降低初创品牌与电商卖家的库存资金压力。</p>
                   </li>
-                  <li class="card">
+                  <li class="card reveal">
+                    <span class="coop-tag">ALL-IN-ONE</span>
                     <p class="card-title">全剂型一站式代工</p>
                     <p class="card-desc">打通一般液态（精油/水/洗护）、膏霜乳液（面霜/乳膏/膏贴）、粉剂（爽身粉）多剂型生产，一家工厂解决多品类需求，减少管理成本。</p>
                   </li>
@@ -558,24 +616,26 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
 
           </div>
         </section>
-        <section id="sec-certificate" class="block block-certificate alt">
+        <section id="sec-certificate" class="block block-certificate">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">Certificates</p>
               <h2 class="block-title">资质凭证</h2>
               <span class="block-bar"></span>
+              <p class="block-subtitle">权威认证与检测背书，点击可查看大图</p>
             </header>
 
-              <div class="cert-grid">
-                <figure class="cert-item portrait g1"><img src="assets/certificate/certificate%20(3).jpg" alt="资质凭证" loading="lazy"></figure>
-                <figure class="cert-item portrait g2"><img src="assets/certificate/certificate%20(4).jpg" alt="资质凭证" loading="lazy"></figure>
-                <figure class="cert-item portrait g3"><img src="assets/certificate/certificate%20(5).jpg" alt="资质凭证" loading="lazy"></figure>
+              <div class="cert-grid reveal">
+                <figure class="cert-item portrait g1"><img src="assets/certificate/certificate%20(3).jpg" alt="质量管理体系认证证书（英文）" loading="lazy"></figure>
+                <figure class="cert-item portrait g2"><img src="assets/certificate/certificate%20(4).jpg" alt="检测报告" loading="lazy"></figure>
+                <figure class="cert-item portrait g3"><img src="assets/certificate/certificate%20(5).jpg" alt="质量管理体系认证证书" loading="lazy"></figure>
                 <div class="cert-stack g4">
-                  <figure class="cert-item landscape"><img src="assets/certificate/certificate%20(1).jpg" alt="资质凭证" loading="lazy"></figure>
-                  <figure class="cert-item landscape"><img src="assets/certificate/certificate%20(2).jpg" alt="资质凭证" loading="lazy"></figure>
+                  <figure class="cert-item landscape"><img src="assets/certificate/certificate%20(1).jpg" alt="保健用品生产达标证" loading="lazy"></figure>
+                  <figure class="cert-item landscape"><img src="assets/certificate/certificate%20(2).jpg" alt="保健用品产品达标证" loading="lazy"></figure>
                 </div>
-                <figure class="cert-item landscape g5"><img src="assets/certificate/certificate%20(6).jpg" alt="资质凭证" loading="lazy"></figure>
-                <figure class="cert-item landscape g6"><img src="assets/certificate/certificate%20(7).jpg" alt="资质凭证" loading="lazy"></figure>
-                <figure class="cert-item landscape g7"><img src="assets/certificate/certificate%20(8).jpg" alt="资质凭证" loading="lazy"></figure>
+                <figure class="cert-item landscape g5"><img src="assets/certificate/certificate%20(6).jpg" alt="保健用品生产达标证" loading="lazy"></figure>
+                <figure class="cert-item landscape g6"><img src="assets/certificate/certificate%20(7).jpg" alt="定点采购企业" loading="lazy"></figure>
+                <figure class="cert-item landscape g7"><img src="assets/certificate/certificate%20(8).jpg" alt="中国人民保险承保" loading="lazy"></figure>
               </div>
 
           </div>
@@ -639,46 +699,39 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
           </div>
         </section>
         -->
-        <section id="sec-faq" class="block block-faq alt">
+        <section id="sec-faq" class="block block-faq">
           <div class="wrap">
-            <header class="block-head">
+            <header class="block-head reveal">
+              <p class="block-en">FAQ</p>
               <h2 class="block-title">常见问题</h2>
               <span class="block-bar"></span>
                 <!-- <p class="block-subtitle">客户最关心的合作细节</p> -->
             </header>
 
               <ul class="faq">
-                  <li class="faq-item">
-                    <span class="faq-tag">
-                      <i>Q1</i>
-                    </span>
+                  <li class="faq-item reveal">
+                    <span class="faq-tag"><i>Q1</i></span>
                     <div class="faq-body">
                       <p class="faq-q">起订量（MOQ）是多少？</p>
                       <p class="faq-a">我们主打柔性代工，支持最小批量起订。具体MOQ视产品剂型（精油/护肤/洗护等）与包材而定，旨在降低您的试水成本，欢迎咨询获取详细报价单</p>
                     </div>
                   </li>
-                  <li class="faq-item">
-                    <span class="faq-tag">
-                      <i>Q2</i>
-                    </span>
+                  <li class="faq-item reveal">
+                    <span class="faq-tag"><i>Q2</i></span>
                     <div class="faq-body">
                       <p class="faq-q">能否协助注册品牌/办理备案？</p>
                       <p class="faq-a">可协助妆字号备案申报及健字号批文指导，并重点提供“儿童小金盾”申报指导。</p>
                     </div>
                   </li>
-                  <li class="faq-item">
-                    <span class="faq-tag">
-                      <i>Q3</i>
-                    </span>
+                  <li class="faq-item reveal">
+                    <span class="faq-tag"><i>Q3</i></span>
                     <div class="faq-body">
                       <p class="faq-q">配方保密如何保障？</p>
-                      <p class="faq-a">签订保密协议 ，配方数据库独立加密管理。</p>
+                      <p class="faq-a">签订保密协议，配方数据库独立加密管理。</p>
                     </div>
                   </li>
-                  <li class="faq-item">
-                    <span class="faq-tag">
-                      <i>Q4</i>
-                    </span>
+                  <li class="faq-item reveal">
+                    <span class="faq-tag"><i>Q4</i></span>
                     <div class="faq-body">
                       <p class="faq-q">儿童护肤品牌，水、霜、油和洗护都要，你们能一站式搞定吗？需要符合小金盾标准吗？</p>
                       <p class="faq-a">完全可以。我们支持液态（水/油/洗护）+膏霜（面霜）全剂型一站式代工。严格执行小金盾法规，配方温和，并全程协助完成小金盾备案及合规申报。</p>
@@ -691,112 +744,61 @@ A：支持小批量起订试水，3-5个工作日快速打样，灵活切换小�
     </main>
 
     <section class="cta">
-      <div class="wrap cta-inner">
+      <div class="wrap cta-inner reveal">
         <div>
+          <p class="cta-en">One-stop Service</p>
           <p class="cta-title">一站式服务，让合作更简单</p>
+          <p class="cta-sub">免费打样 · 包装设计 · 合规备案 · 快速交付，支持线下验厂</p>
         </div>
-        <a class="btn cta-btn" href="tel:19515531385">19515531385</a>
+        <a class="btn btn-gold cta-btn" href="tel:19515531385">19515531385</a>
       </div>
     </section>
 
     <footer class="footer">
-      <div class="wrap">
-        <p class="footer-name">河南佑长生生物科技有限公司</p>
-        <p class="footer-desc">河南佑长生生物科技有限公司，是一家深耕大健康与身体护理领域的现代化源头企业，定位为大健康个护全品类研发生产与品牌定制一体化服务商。</p>
-        <p class="footer-copy">© 河南佑长生生物科技有限公司 版权所有</p>
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a class="logo logo-light" href="#top" title="河南佑长生生物科技有限公司">
+            <span class="logo-seal" aria-hidden="true">佑</span>
+            <span class="logo-text">
+              <span class="logo-name">佑长生</span>
+              <span class="logo-en">YOU CHANG SHENG</span>
+            </span>
+          </a>
+          <p class="footer-name">河南佑长生生物科技有限公司</p>
+          <p class="footer-desc">河南佑长生生物科技有限公司，是一家深耕大健康与身体护理领域的现代化源头企业，定位为大健康个护全品类研发生产与品牌定制一体化服务商。</p>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <p class="footer-h">快速导航</p>
+          <a href="#sec-about">关于我们</a>
+          <a href="#sec-products">产品展示</a>
+          <a href="#sec-advantages">核心优势</a>
+          <a href="#sec-cooperation">合作模式</a>
+          <a href="#sec-process">服务流程</a>
+          <a href="#sec-faq">常见问题</a>
+        </nav>
+        <div class="footer-contact">
+          <p class="footer-h">联系我们</p>
+          <a class="footer-tel" href="tel:19515531385">19515531385</a>
+          <p class="footer-note">支持线下验厂 · 免费打样</p>
+        </div>
       </div>
       <div class="wrap shell footer-inner">
-    <p style="font-size:12px;opacity:.75;color:inherit;margin-top:20px">热门搜索：<strong class="kw-item"><span class="kw-word">精油源头工厂</span></strong> · <strong class="kw-item"><span class="kw-word">大健康产品全品类代工</span></strong> · <strong class="kw-item"><span class="kw-word">资质齐全</span></strong> · <strong class="kw-item"><span class="kw-word">儿童小金盾定制</span></strong> · <strong class="kw-item"><span class="kw-word">小批量起订</span></strong> · <strong class="kw-item"><span class="kw-word">全程备案协助</span></strong></p>
-    
+    <p class="footer-kw">热门搜索：<strong class="kw-item"><span class="kw-word">精油源头工厂</span></strong> · <strong class="kw-item"><span class="kw-word">大健康产品全品类代工</span></strong> · <strong class="kw-item"><span class="kw-word">资质齐全</span></strong> · <strong class="kw-item"><span class="kw-word">儿童小金盾定制</span></strong> · <strong class="kw-item"><span class="kw-word">小批量起订</span></strong> · <strong class="kw-item"><span class="kw-word">全程备案协助</span></strong></p>
+        <p class="footer-copy">© 河南佑长生生物科技有限公司 版权所有</p>
   </div>
+    </footer>
+
+    <div class="float-dock" aria-label="快捷操作">
+      <a class="dock-tel" href="tel:19515531385" aria-label="拨打电话 19515531385"><span>电话咨询</span></a>
+      <button type="button" class="dock-top" id="dock-top" aria-label="回到顶部"></button>
+    </div>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="证书大图" hidden>
+      <button type="button" class="lightbox-close" aria-label="关闭">×</button>
+      <img alt="">
+    </div>
 
 <link rel="stylesheet" href="shared.css"/>
-<script>
-(function () {
-  function fix() {
-    /* 5 同class子元素 → 5列 */
-    [].forEach.call(document.querySelectorAll("ul,ol,div"), function (g) {
-      var c = g.children;
-      if (c.length !== 5) return;
-      var cls = c[0].className;
-      if (!cls) return;
-      for (var i = 1; i < 5; i++) if (c[i].className !== cls) return;
-      if (g.style.gridTemplateColumns) g.style.gridTemplateColumns = "";
-      if (g.style.columnCount) g.style.columnCount = "";
-      g.classList.remove("cols-5");
-      var cs = getComputedStyle(g);
-      if (cs.display === "grid") {
-        if (cs.gridTemplateColumns.split(" ").length === 4 && g.clientWidth / 5 >= 150) {
-          g.style.gridTemplateColumns = "repeat(5,minmax(0,1fr))";
-          g.classList.add("cols-5");
-        }
-      } else if (cs.columnCount === "4" && g.clientWidth / 5 >= 150) {
-        g.style.columnCount = "5";
-        g.classList.add("cols-5");
-      }
-    });
-    /* 产品网格：隐藏溢出行 */
-    document.querySelectorAll(".prod-grid,.product-grid").forEach(function (g) {
-      var items = [].slice.call(g.children);
-      items.forEach(function (el) { el.style.display = "" });
-      var tc = getComputedStyle(g).gridTemplateColumns;
-      if (!tc || tc === "none") return;
-      for (var j = 0; j < items.length; j++) {
-        var ic = getComputedStyle(items[j]);
-        if (ic.gridColumnEnd.indexOf("span") > -1 || ic.gridRowEnd.indexOf("span") > -1 || ic.gridColumnStart.indexOf("span") > -1) return;
-      }
-      var cols = tc.split(" ").length;
-      if (cols < 2 || items.length <= cols) return;
-      var keep = Math.floor(items.length / cols) * cols;
-      for (var i = keep; i < items.length; i++) items[i].style.display = "none";
-    });
-  }
-  fix();
-  var t;
-  window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fix, 150) });
-})();
-</script>
-<script>
-(function () {
-  var rows = document.querySelectorAll(".hscroll");
-  rows.forEach(function (row) {
-    var track = row.querySelector(".hs-track");
-    var prev = row.querySelector(".hs-prev");
-    var next = row.querySelector(".hs-next");
-
-    function amount() {
-      var card = track.querySelector(".hs-card");
-      if (!card) return 260;
-      var gap = parseFloat(getComputedStyle(track).gap) || 18;
-      return card.getBoundingClientRect().width + gap;
-    }
-
-    function update() {
-      var max = track.scrollWidth - track.clientWidth;
-      if (prev) prev.disabled = track.scrollLeft <= 1;
-      if (next) next.disabled = track.scrollLeft >= max - 1;
-    }
-
-    if (prev) prev.addEventListener("click", function () {
-      track.scrollBy({ left: -amount(), behavior: "smooth" });
-    });
-    if (next) next.addEventListener("click", function () {
-      track.scrollBy({ left: amount(), behavior: "smooth" });
-    });
-
-    track.addEventListener("scroll", update, { passive: true });
-    window.addEventListener("resize", update);
-    update();
-  });
-})();
-</script>
-  <style>
-  .rl-wrap{margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)}
-  .rl-title{font-size:13px;font-weight:600;color:rgba(255,255,255,.45);margin-bottom:8px;letter-spacing:.06em}
-  .rl-list{display:grid;grid-template-columns:repeat(4,1fr);gap:6px 0;font-size:12px;line-height:1.7}
-  .rl-list a,.rl-list span{display:block;color:rgba(255,255,255,.42);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:14px}
-  .rl-list a:hover{color:#fff;text-decoration:underline}
-  </style>
-    </footer>
+<script src="main.js" defer></script>
   </body>
 </html>

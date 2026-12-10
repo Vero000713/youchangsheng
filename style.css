@@ -313,6 +313,7 @@ button { font: inherit; }
   background: linear-gradient(rgba(255, 255, 255, .78), rgba(252, 246, 238, .88)), url("assets/bg2.png") center/cover no-repeat;
 }
 .block-certificate { background: linear-gradient(180deg, #fff 0%, var(--sand) 100%); }
+.block-certificate .prose { max-width: 760px; }
 .block-faq { background: var(--cream); }
 
 .block-head { margin-bottom: 52px; max-width: 760px; }
